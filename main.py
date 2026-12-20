@@ -11,6 +11,7 @@ import os
 
 # Final: cat as judge and jailer in one beat; "until she clears me"
 # closes the loop and makes tomorrow's absence her call too.
+# Revision pass: kept the confession beat, tightened the lockdown.
 LINE = (
     "Sorry, can't come in — I coughed once, my cat looked at me like "
     "I'd confessed to a crime, and now nobody leaves this apartment "
@@ -21,7 +22,8 @@ MAX_CHARS = 160
 
 
 def main() -> None:
-    # Normalize whitespace so the entry is exactly one clean line.
+    # Normalize whitespace so the entry is exactly one clean line,
+    # whatever spacing the source string above happens to carry.
     line = " ".join(LINE.split())
     assert 0 < len(line) <= MAX_CHARS, (
         f"line is {len(line)} chars, limit {MAX_CHARS}"
